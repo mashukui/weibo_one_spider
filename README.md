@@ -7,7 +7,7 @@
 </div>
 
 <p align="center">
-  <a href="README.md">简体中文 README</a> | <a href="README.en.md">English README</a>
+  <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
 </p>
 
 > 🔥 微博数据采集工具 / Weibo crawler GUI，支持关键词微博采集、主页微博采集、评论采集、用户信息采集和CSV导出。
