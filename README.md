@@ -262,4 +262,4 @@ cookie用于让软件以当前账号状态访问平台数据。请使用自己�
 <img width="573" height="196" alt="二维码-公众号放底部v4" src="docs/images/wechatv4.png" />
 
 ---
-更多采集工具（抖音 / 小红书 / 微博 / 蒲公英 / 油管）：<a href="https://mgnb.pro">马哥数据采集工坊</a>
+更多采集工具（抖音 / 小红书 / 微博 / 快手 / 油管）：<a href="https://mgnb.pro">马哥数据采集工坊</a>
