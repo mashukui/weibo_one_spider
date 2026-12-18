@@ -6,17 +6,17 @@
 
 </div>
 
-> 🔥 Weibo data collection tool / Weibo crawler GUI, supporting keyword Weibo post collection, profile post collection, comment collection, user profile collection, and CSV export.
+> Weibo data collection tool / Weibo crawler GUI, supporting keyword Weibo post collection, profile post collection, comment collection, user profile collection, and CSV export.
 >
-> 💡 Supports Windows/macOS with no Python environment required. This repository is used for software introduction, release distribution, usage documentation, and issue feedback. The complete source code is not publicly available.
+> Supports Windows/macOS with no Python environment required. This repository is used for software introduction, release distribution, usage documentation, and issue feedback. The complete source code is not publicly available.
 >
-> [⬇️Download Latest Release](https://github.com/mashukui/weibo_one_spider/releases/) | [🎬Video Demo](https://www.bilibili.com/video/BV1ayvYBNEFb/) | [🏠Homepage](https://mashukui.github.io/weibo_one_spider/) | [💳Purchase Access](https://mgnb.pro/product/weibo)
+> [Download Latest Release](https://github.com/mashukui/weibo_one_spider/releases/) | [Video Demo](https://www.bilibili.com/video/BV1ayvYBNEFb/) | [Homepage](https://mashukui.github.io/weibo_one_spider/) | [Purchase Access](https://mgnb.pro/product/weibo)
 
 <p align="center">
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
 </p>
 
-## 👋 Overview
+## Overview
 
 `weibo_one_spider` is a desktop GUI tool designed for Weibo data collection scenarios. It combines keyword Weibo post collection, creator profile post collection, post comment collection, and user profile collection into one client. Users do not need to install or configure a Python environment. Download the client, log in, and start using it.
 
@@ -24,40 +24,55 @@ It is suitable for the following scenarios:
 
 | Scenario | Description |
 | --- | --- |
-| ✅ Academic research | Collect Weibo topics, posts, comments, and user profiles for communication, sociology, journalism, and related research |
-| ✅ Public opinion analysis | Track hot events and public issues, and analyze discussion trends, sentiment shifts, and propagation paths |
-| ✅ Text mining | Export Weibo post text and comments for keyword extraction, topic modeling, sentiment analysis, and related tasks |
-| ✅ Market monitoring | Monitor brand keywords, competitor creator updates, and comment feedback under popular content |
+| Academic research | Collect Weibo topics, posts, comments, and user profiles for communication, sociology, journalism, and related research |
+| Public opinion analysis | Track hot events and public issues, and analyze discussion trends, sentiment shifts, and propagation paths |
+| Text mining | Export Weibo post text and comments for keyword extraction, topic modeling, sentiment analysis, and related tasks |
+| Market monitoring | Monitor brand keywords, competitor creator updates, and comment feedback under popular content |
 
-## ⚙️ Features
+## Table of Contents
+
+- [Features](#features)
+- [Quick Start](#quick-start)
+- [Supported Platforms](#supported-platforms)
+- [Screenshots](#screenshots)
+- [Output Fields](#output-fields)
+- [Technical Notes](#technical-notes)
+- [Pricing](#pricing)
+- [License and Activation Rules](#license-and-activation-rules)
+- [Changelog](#changelog)
+- [FAQ](#faq)
+- [Compliance Statement](#%EF%B8%8F-compliance-statement)
+- [Get the Software](#get-the-software)
+
+## Features
 
 | Feature | Description | Output |
 | --- | --- | --- |
-| ✅ Keyword Weibo post collection | Search Weibo posts by keyword and collect basic post data | CSV |
-| ✅ Profile Weibo post collection | Collect Weibo post lists from creator profile links | CSV |
-| ✅ Comment collection | Collect comment data from Weibo post links | CSV |
-| ✅ User profile collection | Collect user profile, verification, follower, and interaction fields | CSV |
-| ✅ Incremental saving | Save data to CSV after each page to reduce data loss caused by interruptions | CSV |
-| ✅ Runtime logs | Record runtime logs for troubleshooting | logs files |
+| Keyword Weibo post collection | Search Weibo posts by keyword and collect basic post data | CSV |
+| Profile Weibo post collection | Collect Weibo post lists from creator profile links | CSV |
+| Comment collection | Collect comment data from Weibo post links | CSV |
+| User profile collection | Collect user profile, verification, follower, and interaction fields | CSV |
+| Incremental saving | Save data to CSV after each page to reduce data loss caused by interruptions | CSV |
+| Runtime logs | Record runtime logs for troubleshooting | logs files |
 
-## 🚀 Quick Start
+## Quick Start
 
 1. Open [Releases](https://github.com/mashukui/weibo_one_spider/releases/) and download the latest version.
 2. Extract the package and run the client for your operating system.
 3. Use the built-in cookie helper to configure your cookie.
-4. Log in to the software account (no account yet? [Day pass from 29 CNY, instant activation](#-pricing)).
+4. Log in to the software account (no account yet? [Day pass from 29 CNY, instant activation](#pricing)).
 5. Select a collection module and enter a keyword, Weibo post link, or creator profile link.
 6. Click "Start" and wait for the collection task to finish.
 7. Check the CSV files and log files in the software directory.
 
-## 💻 Supported Platforms
+## Supported Platforms
 
 | Platform | Support |
 | --- | --- |
 | Windows | Supported. Download and run the Windows client |
 | macOS | Supported. Download and run the macOS client |
 
-## 🖼️ Screenshots
+## Screenshots
 
 ### Keyword Weibo Post Collection
 
@@ -103,7 +118,7 @@ User profile data 2/2:
 
 ![v2.0 data 2](docs/images/readme/wb_09.png)
 
-## 📊 Output Fields
+## Output Fields
 
 The software generates different CSV files based on the selected collection module. Since there are many fields, the main field groups are shown first. You can expand the sections below to view the full field lists.
 
@@ -163,7 +178,7 @@ User profile link, uid, nickname, gender, IP location, location, verification ty
 
 </details>
 
-## 🛠️ Technical Notes
+## Technical Notes
 
 The software is developed in Python. Core modules include:
 
@@ -177,7 +192,7 @@ The software is developed in Python. Core modules include:
 
 The software collects data through interface requests and does not rely on browser automation or RPA-style operations. During collection, results are saved by page by default. The request interval is usually about 1-2 seconds, which helps control the collection pace and reduce data loss caused by unexpected interruptions.
 
-## 💰 Pricing
+## Pricing
 
 | Plan | Duration | Price | Recommended Usage |
 | --- | --- | --- | --- |
@@ -188,13 +203,13 @@ The software collects data through interface requests and does not rely on brows
 
 Purchase page: [https://mgnb.pro/product/weibo](https://mgnb.pro/product/weibo)
 
-## 🔐 License and Activation Rules
+## License and Activation Rules
 
 - The software uses account and password login (a phone number and password are provided after purchase). One account can only be used on one computer.
 - Only one software instance is allowed on a single computer. Multiple concurrent instances are not supported.
 - The software is maintained by the author, and future versions will be published through GitHub Releases.
 
-## 🕒 Changelog
+## Changelog
 
 | Version | Date | Notes |
 |---|---|---|
@@ -203,37 +218,59 @@ Purchase page: [https://mgnb.pro/product/weibo](https://mgnb.pro/product/weibo)
 
 > For the full release history, see [Releases](https://github.com/mashukui/weibo_one_spider/releases)
 
-## ❓ FAQ
+## FAQ
 
-### Can I use the software after changing computers or reinstalling the system?
+<details>
+<summary>Can I use the software after changing computers or reinstalling the system?</summary>
 
 Yes. Activation is bound to one computer per account. To switch devices, contact the [WeChat official account 老男孩的平凡之路](https://github.com/mashukui/mashukui/blob/main/wechat2.png) and request unbinding; after that you can log in on the new computer.
 
-### Do I need to purchase again for software updates?
+</details>
+
+<details>
+<summary>Do I need to purchase again for software updates?</summary>
 
 No. During the license period, all future versions are freely available on [GitHub Releases](https://github.com/mashukui/weibo_one_spider/releases). Just download the latest version and reinstall.
 
-### Do I need to install Python?
+</details>
+
+<details>
+<summary>Do I need to install Python?</summary>
 
 No. The software is packaged as a desktop client. Download the version for your operating system and run it directly.
 
-### What is the cookie used for?
+</details>
+
+<details>
+<summary>What is the cookie used for?</summary>
 
 The cookie allows the software to access platform data under your current account session. Please use your own account cookie and keep related files secure.
 
-### Will collected data be lost if the task is interrupted?
+</details>
+
+<details>
+<summary>Will collected data be lost if the task is interrupted?</summary>
 
 The software saves CSV files by page instead of waiting until the whole task is complete. If the task is interrupted, data from completed pages is usually still preserved in the result files.
 
-### Where are result files saved?
+</details>
+
+<details>
+<summary>Where are result files saved?</summary>
 
 By default, result files are saved in the software directory. CSV files and log files are generated by feature module.
 
-### How much data can it collect?
+</details>
+
+<details>
+<summary>How much data can it collect?</summary>
 
 The actual amount of data depends on the keyword, account status, platform API response, network environment, and collection frequency. It is recommended to set a reasonable collection range and request interval.
 
-### What should I do if an error occurs?
+</details>
+
+<details>
+<summary>What should I do if an error occurs?</summary>
 
 Check the log files under the `logs` directory first. When reporting an issue, please provide:
 
@@ -243,6 +280,8 @@ Check the log files under the `logs` directory first. When reporting an issue, p
 - Keyword, creator profile link, or Weibo post link entered
 - Error screenshot
 - Log content around the time when the error occurred
+
+</details>
 
 ## ⚠️ Compliance Statement
 
@@ -257,7 +296,7 @@ Do not use this software for:
 
 Users are solely responsible for risks and liabilities caused by improper use.
 
-## 📦 Get the Software
+## Get the Software
 
 - GitHub Releases: [https://github.com/mashukui/weibo_one_spider/releases/](https://github.com/mashukui/weibo_one_spider/releases/)
 - WeChat official account: `老男孩的平凡之路`
