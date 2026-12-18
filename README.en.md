@@ -6,9 +6,7 @@
 
 </div>
 
-> Weibo data collection tool / Weibo crawler GUI, supporting keyword Weibo post collection, profile post collection, comment collection, user profile collection, and CSV export.
->
-> Supports Windows/macOS with no Python environment required. This repository is used for software introduction, release distribution, usage documentation, and issue feedback. The complete source code is not publicly available.
+> Weibo scraper supporting keyword posts, profile posts, comments, and user profile collection.
 >
 > [Download Latest Release](https://github.com/mashukui/weibo_one_spider/releases/) | [Video Demo](https://www.bilibili.com/video/BV1ayvYBNEFb/) | [Homepage](https://mashukui.github.io/weibo_one_spider/) | [Purchase Access](https://mgnb.pro/product/weibo)
 
