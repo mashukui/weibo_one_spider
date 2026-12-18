@@ -16,19 +16,6 @@
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
 </p>
 
-## Overview
-
-`weibo_one_spider` is a desktop GUI tool designed for Weibo data collection scenarios. It combines keyword Weibo post collection, creator profile post collection, post comment collection, and user profile collection into one client. Users do not need to install or configure a Python environment. Download the client, log in, and start using it.
-
-It is suitable for the following scenarios:
-
-| Scenario | Description |
-| --- | --- |
-| Academic research | Collect Weibo topics, posts, comments, and user profiles for communication, sociology, journalism, and related research |
-| Public opinion analysis | Track hot events and public issues, and analyze discussion trends, sentiment shifts, and propagation paths |
-| Text mining | Export Weibo post text and comments for keyword extraction, topic modeling, sentiment analysis, and related tasks |
-| Market monitoring | Monitor brand keywords, competitor creator updates, and comment feedback under popular content |
-
 ## Table of Contents
 
 - [Features](#features)
@@ -43,6 +30,19 @@ It is suitable for the following scenarios:
 - [FAQ](#faq)
 - [Compliance Statement](#%EF%B8%8F-compliance-statement)
 - [Get the Software](#get-the-software)
+
+## Overview
+
+`weibo_one_spider` is a desktop GUI tool designed for Weibo data collection scenarios. It combines keyword Weibo post collection, creator profile post collection, post comment collection, and user profile collection into one client. Users do not need to install or configure a Python environment. Download the client, log in, and start using it.
+
+It is suitable for the following scenarios:
+
+| Scenario | Description |
+| --- | --- |
+| Academic research | Collect Weibo topics, posts, comments, and user profiles for communication, sociology, journalism, and related research |
+| Public opinion analysis | Track hot events and public issues, and analyze discussion trends, sentiment shifts, and propagation paths |
+| Text mining | Export Weibo post text and comments for keyword extraction, topic modeling, sentiment analysis, and related tasks |
+| Market monitoring | Monitor brand keywords, competitor creator updates, and comment feedback under popular content |
 
 ## Features
 
