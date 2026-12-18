@@ -4,11 +4,9 @@
 
 [![Release](https://img.shields.io/github/v/release/mashukui/weibo_one_spider?style=flat)](https://github.com/mashukui/weibo_one_spider/releases) [![Downloads](https://img.shields.io/github/downloads/mashukui/weibo_one_spider/total?style=flat&label=Downloads)](https://github.com/mashukui/weibo_one_spider/releases) [![Last Update](https://img.shields.io/github/release-date/mashukui/weibo_one_spider?style=flat)](https://github.com/mashukui/weibo_one_spider/releases) ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-blue?style=flat)
 
-</div>
+[Download Latest Release](https://github.com/mashukui/weibo_one_spider/releases/) · [Video Demo](https://www.bilibili.com/video/BV1ayvYBNEFb/) · [Homepage](https://mashukui.github.io/weibo_one_spider/) · [Purchase Access](https://mgnb.pro/product/weibo)
 
-> Weibo scraper supporting keyword posts, profile posts, comments, and user profile collection.
->
-> [Download Latest Release](https://github.com/mashukui/weibo_one_spider/releases/) | [Video Demo](https://www.bilibili.com/video/BV1ayvYBNEFb/) | [Homepage](https://mashukui.github.io/weibo_one_spider/) | [Purchase Access](https://mgnb.pro/product/weibo)
+</div>
 
 <p align="center">
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>

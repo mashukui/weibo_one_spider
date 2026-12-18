@@ -4,15 +4,13 @@
 
 [![Release](https://img.shields.io/github/v/release/mashukui/weibo_one_spider?style=flat)](https://github.com/mashukui/weibo_one_spider/releases) [![下载量](https://img.shields.io/github/downloads/mashukui/weibo_one_spider/total?style=flat&label=Downloads)](https://github.com/mashukui/weibo_one_spider/releases) [![最近更新](https://img.shields.io/github/release-date/mashukui/weibo_one_spider?style=flat)](https://github.com/mashukui/weibo_one_spider/releases) ![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20%7C%20macOS-blue?style=flat)
 
+[下载最新版](https://github.com/mashukui/weibo_one_spider/releases/) · [使用演示](https://www.bilibili.com/video/BV1ayvYBNEFb/) · [产品主页](https://mashukui.github.io/weibo_one_spider/) · [开通使用](https://mgnb.pro/product/weibo)
+
 </div>
 
 <p align="center">
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
 </p>
-
-> 微博爬虫软件，支持关键词微博、主页微博、评论和用户信息采集。
->
-> [下载最新版](https://github.com/mashukui/weibo_one_spider/releases/) | [使用演示](https://www.bilibili.com/video/BV1ayvYBNEFb/) | [产品主页](https://mashukui.github.io/weibo_one_spider/) | [开通使用](https://mgnb.pro/product/weibo)
 
 ## 目录
 
